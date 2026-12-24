@@ -1,0 +1,7 @@
+# Serving needs no PyTorch, which keeps the Docker image small.
+numpy>=1.26
+pillow>=10.4
+onnxruntime>=1.20
+fastapi>=0.115
+uvicorn>=0.32
+python-multipart>=0.0.12

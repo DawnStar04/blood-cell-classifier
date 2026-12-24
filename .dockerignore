@@ -1,0 +1,9 @@
+.git
+.venv
+data
+notebooks
+tests
+mlruns
+mlflow.db
+artifacts/*
+!artifacts/model_int8.onnx
